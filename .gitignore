@@ -1,0 +1,14 @@
+# Données lourdes, regénérables par scripts/download_cps.py + scripts/build_cps_all.py
+data/cps/raw/
+data/cps/cps_sessions_all.parquet
+
+# Figures intermédiaires de la présentation (intégrées dans docs/presentation.html)
+outputs/figures/slides/
+
+# Divers
+__MACOSX/
+~$*
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store

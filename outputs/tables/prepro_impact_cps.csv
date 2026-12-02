@@ -1,0 +1,8 @@
+étape,sessions retirées,MWh retirés,sessions restantes,MWh restants
+Sessions brutes (oct-2024 → oct-2026),0,0.0,2619262,58364.456867000015
+Type hors ac / rapid / ultra_rapid,5896,121.83802899999998,2613366,58242.61883799997
+Énergie manquante ou ≤ 0,133959,0.0,2479407,58242.618838
+"Durée manquante, nulle ou négative",47423,1311.7420590000002,2431984,56930.876779
+Durée > 24 h,7615,224.608114,2424369,56706.26866499999
+Puissance moyenne impossible,5110,2683.831348,2419259,54022.437316999974
+"Doublon exact (borne, connecteur, début, kWh)",29,0.111205,2419230,54022.32611199996
